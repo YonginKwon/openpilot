@@ -36,6 +36,7 @@ def register(show_spinner=False) -> str | None:
   entirely.
   """
   params = Params()
+  return UNREGISTERED_DONGLE_ID
 
 
   #return UNREGISTERED_DONGLE_ID  # for c3lite, clone
